@@ -77,13 +77,13 @@ The script is designed for Linux systems with the required standard utilities.
 ### 1. Clone the Repository
 
 ```bash
-git clone git@github-personal:abasit8037/linux-systemadmin-miniprojects-to-advanced.git
+git clone git@github-personal:abasit8037/systemadmin-miniprojects-to-advanced.git
 ```
 
 ### 2. Navigate to the Project
 
 ```bash
-cd linux-systemadmin-miniprojects-to-advanced/01-Beginner-Projects/01-server-performance-stats
+cd systemadmin-miniprojects-to-advanced/01-Beginner-Projects/01-server-performance-stats
 ```
 
 ### 3. Make the Script Executable
